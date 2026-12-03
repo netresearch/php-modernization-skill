@@ -3,8 +3,8 @@
   "version": "1.25.2",
   "description": "PHP 8.x modernization patterns with type safety and PHPStan",
   "author": {
-    "name": "Netresearch DTT GmbH",
-    "url": "https://www.netresearch.de"
+    "name": "Lufox Digital GmbH",
+    "url": "https://www.lufox.de/"
   },
   "repository": "https://github.com/netresearch/php-modernization-skill",
   "license": "(MIT AND CC-BY-SA-4.0)",

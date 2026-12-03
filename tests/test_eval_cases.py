@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 """Prove the checks of the executable eval cases in evals/cases/.
 
 Runs ``evals/cases/check_case.py --self-test``: for every case the start

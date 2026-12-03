@@ -1,6 +1,6 @@
 ---
 # SPDX-License-Identifier: CC-BY-SA-4.0
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 name: php-modernization
 description: "Use when modernizing PHP code: PHP 8.1-8.5 features, PSR/PHP-FIG/PER-CS compliance, PHPStan/Rector/PHP-CS-Fixer/PHPat tooling, DTOs/enums/readonly/property hooks, type safety. Triggers: PHP modernization, type safety, PHPStan, Rector, PHP-CS-Fixer, enum, DTO, readonly, strict_types, property hooks, PHP 8.4, PHP 8.5."
 license: "(MIT AND CC-BY-SA-4.0)"
@@ -8,7 +8,7 @@ compatibility: "Requires uv (runs the scripts on Python 3.11 or later), php 8.1+
 metadata:
   version: "1.25.2"
   repository: "https://github.com/netresearch/php-modernization-skill"
-  author: "Netresearch DTT GmbH"
+  author: "Lufox Digital GmbH"
 allowed-tools:
   - "Bash(php:*)"
   - "Bash(composer:*)"
