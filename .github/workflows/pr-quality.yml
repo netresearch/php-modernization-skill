@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 # SECURITY: This caller runs on `pull_request_target`, so the job receives
 # base-branch permissions (including `pull-requests: write`). Do NOT add an

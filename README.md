@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 # PHP Modernization Skill
 
@@ -79,7 +79,7 @@ The full table of references is in [`SKILL.md`](skills/php-modernization/SKILL.m
 
 ### Marketplace (recommended)
 
-Add the [Netresearch marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills.
+Add the [Lufox marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills.
 
 ```bash
 # Claude Code
@@ -291,7 +291,7 @@ CI runs both suites on every pull request and every push to `main` through [`.gi
 
 ## Governance and policies
 
-This repository follows the Netresearch organisation policies:
+This repository follows the Lufox organisation policies:
 
 - [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and disputes resolved, and continuity.
 - [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
@@ -317,6 +317,4 @@ This project uses split licensing:
 
 See the individual license files for full terms.
 
-## Credits
-
-Developed and maintained by [Netresearch DTT GmbH](https://www.netresearch.de/).
+Copyright (c) 2025-2026 [Lufox Digital GmbH](https://www.lufox.de/)

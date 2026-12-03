@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # Runtime for evals/run_agent_cases.py --sandbox docker: PHP, Composer, git
 # and uv with Python for the skill's scripts and the checker. The claude
