@@ -535,7 +535,10 @@ class VerifierTest(unittest.TestCase):
             path_dir = root / "path"
             path_dir.mkdir()
             for tool in ("cat", "dirname"):
-                (path_dir / tool).symlink_to(shutil.which(tool))
+                found = shutil.which(tool)
+                if found is None:
+                    self.fail(f"{tool} is not on PATH")
+                (path_dir / tool).symlink_to(found)
             result = subprocess.run(
                 [
                     sys.executable,

@@ -92,6 +92,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime
 from pathlib import Path
+from typing import Any
 
 REPO = Path(__file__).resolve().parent.parent
 CASES = REPO / "evals" / "cases"
@@ -683,6 +684,7 @@ def run_one(
         encoding="utf-8",
     )
     checked = score(case["id"], tree, args)
+    checks: dict[str, Any]
     try:
         checks = json.loads(checked)
     except json.JSONDecodeError:
