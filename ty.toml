@@ -1,0 +1,10 @@
+# Configuration for the ty type checker (https://docs.astral.sh/ty/).
+# CI runs `uvx ty check` from the repository root through the shared
+# validate.yml workflow of netresearch/skill-repo-skill.
+
+[environment]
+# The scripts declare requires-python = ">=3.11" (PEP 723).
+python-version = "3.11"
+# The scripts and the eval runners import sibling modules after putting their
+# own directory on sys.path; these are those first-party import roots.
+extra-paths = ["skills/php-modernization/scripts", "evals"]
