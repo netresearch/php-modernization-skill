@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/netresearch/php-modernization-skill/schemas/verification-result.schema.json",
+  "$id": "https://github.com/lufox-digital/php-modernization-skill/schemas/verification-result.schema.json",
   "title": "PHP Modernization Verification Result",
   "description": "Output schema for skills/php-modernization/scripts/verify_php_project.py --format json. Stable contract; checkpoint IDs are never renumbered.",
   "type": "object",

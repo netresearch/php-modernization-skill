@@ -73,7 +73,7 @@
 
 `uv` is required for the Python tools; the Bash wrapper falls back to `python3` when `uv` is missing.
 
-- `composer install` — install Composer dependencies (requires [composer-agent-skill-plugin](https://github.com/netresearch/composer-agent-skill-plugin)).
+- `composer install` — install Composer dependencies (requires [composer-agent-skill-plugin](https://github.com/lufox-digital/composer-agent-skill-plugin)).
 - `bash skills/php-modernization/scripts/verify-php-project.sh [path]` — backward-compatible wrapper for the verifier.
 - `bash skills/php-modernization/scripts/verify-php-project.sh introspect [path]` — wrapper for the introspector.
 - `uv run skills/php-modernization/scripts/introspect.py --root .` — emit the project profile (cheap, no subprocesses).

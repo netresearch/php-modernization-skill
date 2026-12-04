@@ -399,7 +399,7 @@ def composer_script_matches(
 
     Name matches take precedence (cheaper, unambiguous). Value markers are
     matched against script bodies (string or list-of-strings) so projects
-    that wrap a tool under a non-standard script name (e.g. Netresearch's
+    that wrap a tool under a non-standard script name (e.g. Lufox's
     ``ci:cgl`` running ``vendor/bin/php-cs-fixer fix``) are still
     recognised.
     """
@@ -720,7 +720,7 @@ def check_pm09(root: Path) -> tuple[Check, Path | None]:
 
 
 def check_pm13(composer: dict[str, Any] | None) -> Check:
-    # Names: PSR/de-facto + Netresearch ``ci:cgl`` / bare ``cgl`` convention.
+    # Names: PSR/de-facto + Lufox ``ci:cgl`` / bare ``cgl`` convention.
     # Value markers: ``php-cs-fixer fix`` is specific enough to avoid colliding
     # with the dry-run check command (``php-cs-fixer check`` / ``--dry-run``).
     found = composer_script_matches(
@@ -751,7 +751,7 @@ def check_pm13(composer: dict[str, Any] | None) -> Check:
 
 
 def check_pm14(composer: dict[str, Any] | None) -> Check:
-    # Names: PSR/de-facto + Netresearch CI naming.
+    # Names: PSR/de-facto + Lufox CI naming.
     # Value markers: tighten with the analyse subcommand to avoid matching
     # mere mentions of the binary path.
     found = composer_script_matches(
@@ -1634,7 +1634,7 @@ def to_sarif(report: Report) -> dict[str, Any]:
                     "driver": {
                         "name": "php-modernization-verifier",
                         "version": SKILL_VERSION,
-                        "informationUri": "https://github.com/netresearch/php-modernization-skill",
+                        "informationUri": "https://github.com/lufox-digital/php-modernization-skill",
                         "rules": rules,
                     }
                 },
