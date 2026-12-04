@@ -7,7 +7,7 @@ license: "(MIT AND CC-BY-SA-4.0)"
 compatibility: "Requires uv (runs the scripts on Python 3.11 or later), php 8.1+, composer."
 metadata:
   version: "1.25.2"
-  repository: "https://github.com/netresearch/php-modernization-skill"
+  repository: "https://github.com/lufox-digital/php-modernization-skill"
   author: "Lufox Digital GmbH"
 allowed-tools:
   - "Bash(php:*)"

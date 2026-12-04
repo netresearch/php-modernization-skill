@@ -20,7 +20,7 @@
         "netresearch/agent-php-modernization": "self.version"
     },
     "support": {
-        "issues": "https://github.com/netresearch/php-modernization-skill/issues",
-        "source": "https://github.com/netresearch/php-modernization-skill"
+        "issues": "https://github.com/lufox-digital/php-modernization-skill/issues",
+        "source": "https://github.com/lufox-digital/php-modernization-skill"
     }
 }

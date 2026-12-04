@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/netresearch/php-modernization-skill/schemas/project-profile.schema.json",
+  "$id": "https://github.com/lufox-digital/php-modernization-skill/schemas/project-profile.schema.json",
   "title": "PHP Modernization Project Profile",
   "description": "Output schema for skills/php-modernization/scripts/introspect.py — cheap first-touch project shape (no subprocess invocations beyond `php --version`).",
   "type": "object",

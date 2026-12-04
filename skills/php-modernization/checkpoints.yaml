@@ -182,7 +182,7 @@ mechanical:
   # === COMPOSER CONFIGURATION ===
   # Accepted script names mirror scripts/verify_php_project.py (check_pm13/14/15)
   # so the YAML checkpoint and the Python verifier cannot disagree. They add the
-  # Netresearch / TYPO3 `ci:*` convention, under which the same capability is
+  # Lufox / TYPO3 `ci:*` convention, under which the same capability is
   # named ci:cgl (fix) and ci:test:php:phpstan / ci:test:php:rector.
   # ci:test:php:cgl is deliberately NOT accepted by PM-13: it is the dry-run
   # CHECK script, not a fix script, so a project that can only report style

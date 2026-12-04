@@ -79,11 +79,11 @@ The full table of references is in [`SKILL.md`](skills/php-modernization/SKILL.m
 
 ### Marketplace (recommended)
 
-Add the [Lufox marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills.
+Add the [Lufox marketplace](https://github.com/lufox-digital/claude-code-marketplace) once, then browse and install skills.
 
 ```bash
 # Claude Code
-/plugin marketplace add netresearch/claude-code-marketplace
+/plugin marketplace add lufox-digital/claude-code-marketplace
 /plugin install php-modernization@netresearch-claude-code-marketplace
 ```
 
@@ -93,7 +93,7 @@ Since Claude Code 2.1.157 a plugin directory under your personal skills director
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/netresearch/php-modernization-skill.git \
+git clone https://github.com/lufox-digital/php-modernization-skill.git \
   ~/.claude/skills/php-modernization
 ```
 
@@ -104,7 +104,7 @@ It loads as `php-modernization@skills-dir` on the next session. Update with `git
 Install with any [Agent Skills](https://agentskills.io)-compatible agent:
 
 ```bash
-npx skills add https://github.com/netresearch/php-modernization-skill --skill php-modernization
+npx skills add https://github.com/lufox-digital/php-modernization-skill --skill php-modernization
 ```
 
 ### Composer (PHP projects)
@@ -113,16 +113,16 @@ npx skills add https://github.com/netresearch/php-modernization-skill --skill ph
 composer require netresearch/php-modernization-skill
 ```
 
-Requires [netresearch/composer-agent-skill-plugin](https://github.com/netresearch/composer-agent-skill-plugin).
+Requires [netresearch/composer-agent-skill-plugin](https://github.com/lufox-digital/composer-agent-skill-plugin).
 
 ### Download release
 
-Download the [latest release](https://github.com/netresearch/php-modernization-skill/releases/latest) and extract to your agent's skills directory.
+Download the [latest release](https://github.com/lufox-digital/php-modernization-skill/releases/latest) and extract to your agent's skills directory.
 
 ### Git clone
 
 ```bash
-git clone https://github.com/netresearch/php-modernization-skill.git
+git clone https://github.com/lufox-digital/php-modernization-skill.git
 ```
 
 ## Usage
@@ -270,7 +270,7 @@ Why: compile-time type checks, IDE autocompletion, exhaustive `match()` enforcem
 
 ## Contributing
 
-Open issues and pull requests on [GitHub](https://github.com/netresearch/php-modernization-skill). The commands for working on this repository are listed in [AGENTS.md](AGENTS.md#commands).
+Open issues and pull requests on [GitHub](https://github.com/lufox-digital/php-modernization-skill). The commands for working on this repository are listed in [AGENTS.md](AGENTS.md#commands).
 
 ### Tests
 
@@ -293,11 +293,11 @@ CI runs both suites on every pull request and every push to `main` through [`.gi
 
 This repository follows the Lufox organisation policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and disputes resolved, and continuity.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and the exception process for dependency (SCA) and static analysis (SAST) findings.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): who holds administrative access to this repository and the organisation.
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and disputes resolved, and continuity.
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and the exception process for dependency (SCA) and static analysis (SAST) findings.
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): who holds administrative access to this repository and the organisation.
 
 The security assurance case for this skill (threat model, trust boundaries, countermeasures and limits) is in [docs/SECURITY-ASSURANCE.md](docs/SECURITY-ASSURANCE.md).
 
@@ -305,7 +305,7 @@ Checks that run on pull requests in this repository:
 
 - Every pull request: Skill Validation (`lint.yml`: skill structure, markdownlint, yamllint, actionlint, JSON syntax, ShellCheck, Ruff, checkpoint schema), Eval Validation (`eval-validate.yml`), Skill Tests (`tests.yml`: `scripts/test_fixtures.py` and `tests/test_scripts.py`), PR Quality Gates (`pr-quality.yml`: approves pull requests whose author has write access or higher) and Label PR (`labeler.yml`).
 - Every pull request, skipped unless Renovate or Dependabot opened it: Auto-merge dependency PRs (`auto-merge-deps.yml`).
-- Pull requests to `main` or `master`: `security.yml` with Betterleaks (secret scanning), zizmor (workflow static analysis), dependency review (fails on vulnerabilities of severity high or above), Composer Audit and Opengrep SAST (thresholds as in the organisation's [static analysis rule](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast)), and CodeQL (actions, python); Harness Verification (`harness-verify.yml`) and Template Drift (`check-template-drift.yml`).
+- Pull requests to `main` or `master`: `security.yml` with Betterleaks (secret scanning), zizmor (workflow static analysis), dependency review (fails on vulnerabilities of severity high or above), Composer Audit and Opengrep SAST (thresholds as in the organisation's [static analysis rule](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast)), and CodeQL (actions, python); Harness Verification (`harness-verify.yml`) and Template Drift (`check-template-drift.yml`).
 - Configured outside the workflow files: SonarCloud Code Analysis, the DCO check and the CodeRabbit review status. Code scanning also reports each analyser's results as a check run of its own: `CodeQL`, `SonarCloud`, `zizmor`, `betterleaks` and `Opengrep OSS`. GitHub secret scanning with push protection is enabled as a repository setting.
 
 ## License
